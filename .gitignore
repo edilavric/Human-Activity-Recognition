@@ -1,0 +1,32 @@
+# Datasets (PREA MARI - rămân doar local)
+full_dataset/
+hmdb_dataset/
+activity_dataset/
+camera_web_data/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+
+# Modele antrenate
+models/*.h5
+!models/.gitkeep
+
+# Date procesate
+processed_data/*.npy
+!processed_data/.gitkeep
+
+# Grafice
+plots/*.png
+!plots/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+test.py
+
+# IDE
+.vscode/
+.idea/
